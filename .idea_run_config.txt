@@ -1,0 +1,5 @@
+This project is PyCharm-ready. To run tests:
+1. Open the project folder in PyCharm.
+2. Create a new Run/Debug configuration -> pytest.
+3. Use the project interpreter (virtualenv) where requirements are installed.
+4. Set 'Additional Arguments' to: --html=reports/report.html
